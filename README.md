@@ -92,6 +92,7 @@ Created by **Gautam Vaishnav**
 
 ---
 `
-## ⭐ If you like this project
+## ⭐ website preview📸
+![Game Screenshot](./image/screenshot.png)
 
-Give it a ⭐ on GitHub and share with others!
+
