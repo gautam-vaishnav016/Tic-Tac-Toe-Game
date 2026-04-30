@@ -91,7 +91,7 @@ const drawSound = new Audio("./sound/draw.mp3");
 Created by **Gautam Vaishnav**
 
 ---
-`
+
 ## ⭐ website preview📸
 ![Game Screenshot](./image/screenshot.png)
 
