@@ -95,4 +95,7 @@ Created by **Gautam Vaishnav**
 ## ⭐ website preview📸
 ![Game Screenshot](./image/screenshot.png)
 
+## Deploy on GitHub Page
+https://gautam-vaishnav016.github.io/Tic-Tac-Toe-Game/
+
 
